@@ -1,0 +1,28 @@
+{
+  "name": "prowider",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test tests/api.mjs",
+    "build": "next build --webpack",
+    "start": "next start",
+    "dev": "next dev",
+    "lint": "eslint app lib proxy.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3"
+  }
+}
