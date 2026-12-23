@@ -1,4 +1,8 @@
-# Prowider
+# Prowider · Service request routing
+
+An AI-assisted internship assignment using Next.js, TypeScript and PostgreSQL. Each request goes to a group of eligible providers. A rotating queue distributes work and holds requests when providers reach their quotas.
+
+**Technical focus.** The [database function](schema.sql) stores the rotation so restarting the server does not reset who goes next. The [tests](tests) document the expected behaviour. Payments and notifications are simulated.
 
 [Request a service](https://prowider-red.vercel.app/request-service) · [Dashboard](https://prowider-red.vercel.app/dashboard) · [Test tools](https://prowider-red.vercel.app/test-tools)
 
